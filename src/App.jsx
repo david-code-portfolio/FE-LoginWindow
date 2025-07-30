@@ -36,11 +36,11 @@ function App() {
             <p className='bg-(--dark-color) text-(--lighter-color) absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 px-8 text-center max-2xl:text-sm max-sm:text-xs max-sm:px-4'>Or register with</p>
           </span>
           <button className='sign-btns hover'>
-            <img src="../src/images/google-icon.png" alt="" className='w-7 h-7 max-2xl:w-5 max-2xl:h-5'/>
+            <img src="./src/images/google-icon.png" alt="" className='w-7 h-7 max-2xl:w-5 max-2xl:h-5'/>
             Google
           </button>
           <button className='sign-btns hover'>
-            <img src="../src/images/apple-icon.png" alt="" className='w-7 h-8 max-2xl:w-5 max-2xl:h-6'/>
+            <img src="./src/images/apple-icon.png" alt="" className='w-7 h-8 max-2xl:w-5 max-2xl:h-6'/>
             Apple
           </button>
         </div>
